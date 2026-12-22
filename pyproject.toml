@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pauth-artifact"
+version = "1.2.0"
+description = "Functional reproduction of PAuth downlink authentication for tiny IoT"
+readme = "README.md"
+license = "CERN-OHL-P-2.0"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0,<3", "matplotlib>=3.9,<4"]
+
+[project.scripts]
+pauth = "pauth.__main__:main"
+
+[tool.setuptools]
+packages = ["pauth"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

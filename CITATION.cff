@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the PAuth paper when using this artifact."
+title: "PAuth functional reproduction"
+type: software
+version: 1.2.0
+license: CERN-OHL-P-2.0
+authors:
+  - family-names: Wang
+    given-names: Han
+  - family-names: Zhang
+    given-names: Chong
+  - family-names: Meng
+    given-names: Qianhe
+  - family-names: Lu
+    given-names: Li
+preferred-citation:
+  type: article
+  doi: "10.1109/TDSC.2026.3757151"
+  year: 2026
+  title: "PAuth: Identifying the Missing Link in Trustworthy Tiny IoT"
+  journal: "IEEE Transactions on Dependable and Secure Computing"
+  authors:
+    - family-names: Wang
+      given-names: Han
+    - family-names: Zhang
+      given-names: Chong
+    - family-names: Meng
+      given-names: Qianhe
+    - family-names: Lu
+      given-names: Li

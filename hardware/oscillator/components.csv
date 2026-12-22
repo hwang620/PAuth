@@ -1,0 +1,7 @@
+reference,symbol,value,comment,footprint,side
+C1,Ceramic_Chip_Capacitor,TUNE,N/A,0603,TOP
+Ct,Ceramic_Chip_Capacitor,TUNE,N/A,0603,TOP
+L1,Inductor,TUNE,N/A,0603,TOP
+PJ1,SMA,,SMA,SMA,TOP
+PJ2,SMA-KWE15X13. 8X7,,SMA-KWE15X13. 8X7,SMA-TH_SMA-KWE,TOP
+Tunnel Diode,td_ai301,,td_ai301,td_ai301,TOP

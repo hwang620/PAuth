@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.npz binary
+*.PrjPcb binary
+*.PrjPCB binary
+*.PcbDoc binary
+*.SchDoc binary
+hardware/oscillator/Constraints.xml -text whitespace=cr-at-eol

@@ -1,0 +1,44 @@
+reference,symbol,value,comment,footprint,side
+C1,Ceramic Chip Capacitor,tune,Ceramic Chip Capacitor,0402,TOP
+C10,Ceramic_Chip_Capacitor,4pF/1pF,Ceramic_Chip_Capacitor,0402,TOP
+C11,Ceramic_Chip_Capacitor,1uF,Ceramic_Chip_Capacitor,0402,TOP
+C12,Cap,100pF,,6-0805_N,TOP
+C13,Cap,100nF,Capacitor,0402,TOP
+C2,Ceramic Chip Capacitor,tune,Ceramic Chip Capacitor,0402,TOP
+C3,Ceramic Chip Capacitor,1uF,Ceramic Chip Capacitor,0603,TOP
+C4,Ceramic Chip Capacitor,1uF,Ceramic Chip Capacitor,0603,TOP
+C5,Ceramic Chip Capacitor,270pF,Ceramic Chip Capacitor,0603,TOP
+C6,Ceramic_Chip_Capacitor,10uF,Ceramic_Chip_Capacitor,0402,TOP
+C7,Ceramic_Chip_Capacitor,4pF/1pF,Ceramic_Chip_Capacitor,0402,TOP
+C8,Ceramic Chip Capacitor,1uF,Ceramic Chip Capacitor,0603,TOP
+C9,Ceramic_Chip_Capacitor,10uF,Ceramic_Chip_Capacitor,0402,TOP
+Cp1,Ceramic_Chip_Capacitor,10pF,Ceramic_Chip_Capacitor,0402,TOP
+Cs1,Ceramic_Chip_Capacitor,7pF,Ceramic_Chip_Capacitor,0402,TOP
+D1,SMS7630-005LF,,SMS7630-005LF,"SOT-23, SMS7630",TOP
+D2,DIODE,,PMEG1201AESFYL,DIODE,TOP
+L1,Inductor,tune,Inductor,0402,TOP
+L2,Inductor,100mH,Inductor,0805,TOP
+L3,Inductor,100mH,Inductor,0805,TOP
+L4,Resistor,0R ferrite bead,Resistor,0402,TOP
+P1,Header 2,,Header 2,HDR1X2,TOP
+P2,Header 4,,Header 4,HDR1X4,TOP
+P3,Header 3,,Header 3,HDR1X3,TOP
+PJ1,SMA,,SMA,SMA,TOP
+Q1,MOSFET-N,,DMG2302UK,NMOS-DMG2302UK,TOP
+R1,Resistor,30k,Resistor,0603,TOP
+R10,Resistor,360k/620k,Resistor,0805,TOP
+R11,Res2,3.3MR,Resistor,6-0805_N,TOP
+R12,Res2,0R,Resistor,6-0805_N,TOP
+R13,Res2,0R,Resistor,6-0805_N,TOP
+R14,Res2,DNP,Resistor,6-0805_N,TOP
+R3,Resistor,10k,Resistor,0603,TOP
+R4,Resistor,160k/750k,Resistor,0603,TOP
+R5,Resistor,30k,Resistor,0603,TOP
+R6,Resistor,10k,Resistor,0603,TOP
+R7,Resistor,160k/750k,Resistor,0603,TOP
+R8,Resistor,0R,Resistor,0603,TOP
+R9,Resistor,200k,Resistor,0805,TOP
+U1,TLV9001IDBVR,,TLV9001IDBVR,SOT-23-5-TLV9001,TOP
+U2,TLV9001IDBVR,,TLV9001IDBVR,SOT-23-5-TLV9001,TOP
+U3,NCS2200SQ2T2G,,NCS2200SQ2T2G,sc70-5,TOP
+U4,MAX9040AEUK,,MAX9040AEUK,SOT23-5-MAXIM,TOP

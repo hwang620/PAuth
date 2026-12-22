@@ -1,0 +1,19 @@
+reference,pin,layer,net
+C1,1,top,NetC1_1
+C1,2,top,NetC1_2
+Ct,1,top,GND
+Ct,2,top,NetC1_1
+L1,1,top,NetC1_2
+L1,2,top,NetL1_2
+PJ1,1,top,NetC1_1
+PJ1,2,bottom,GND
+PJ1,2,bottom,GND
+PJ1,2,top,GND
+PJ1,2,top,GND
+PJ2,1,through,GND
+PJ2,2,through,GND
+PJ2,3,through,GND
+PJ2,4,through,GND
+PJ2,5,through,NetL1_2
+Tunnel Diode,+,top,NetC1_2
+Tunnel Diode,-,top,GND
